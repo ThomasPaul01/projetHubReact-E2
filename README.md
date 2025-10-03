@@ -35,7 +35,7 @@ Une application web moderne pour la gestion des collaborateurs et de leurs tâch
 
 ```bash
 # Cloner le repository
-git clone <URL_DU_REPO>
+git clone https://github.com/ThomasPaul01/projetHubReact-E2.git
 
 # Naviguer dans le dossier
 cd projetHubReact-E2
