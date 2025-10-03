@@ -1,0 +1,107 @@
+/* UserTodos styles améliorés */
+.user-todos {
+  margin-top: 2rem;
+}
+.todos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.todos-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #f3f3f3;
+  font-weight: 700;
+}
+.add-task-btn {
+  background: #6366f1;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.7em 2em;
+  border-radius: 10px;
+  border: none;
+  font-size: 1.08rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(99,102,241,0.12);
+  transition: background 0.2s;
+}
+.add-task-btn:hover {
+  background: #4f46e5;
+}
+.todos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.todo-card {
+  background: #23242a;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.todo-card.completed {
+  opacity: 0.7;
+}
+.todo-checkbox input[type="checkbox"] {
+  accent-color: #4ade80;
+  width: 1.3em;
+  height: 1.3em;
+}
+.todo-content {
+  flex: 1;
+}
+.todo-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #f3f3f3;
+}
+.todo-meta {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 0.3rem;
+}
+.todo-status-badge {
+  padding: 0.25em 0.9em;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+.todo-status-badge.completed {
+  background: #4ade80;
+  color: #23242a;
+}
+.todo-status-badge.pending {
+  background: #fbbf24;
+  color: #23242a;
+}
+.todo-id {
+  color: #b3b3b3;
+  font-size: 1rem;
+}
+.no-todos {
+  color: #b3b3b3;
+  font-size: 1.08rem;
+  text-align: center;
+  margin: 2rem 0;
+}
+@media (max-width: 700px) {
+  .todos-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.7rem;
+  }
+  .add-task-btn {
+    width: 100%;
+    padding: 0.7em 0;
+  }
+  .todo-card {
+    padding: 1rem;
+    gap: 0.7rem;
+  }
+}

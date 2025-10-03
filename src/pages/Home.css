@@ -1,0 +1,47 @@
+/* Home Page Styles */
+.app {
+    min-height: 100vh;
+    background: var(--bg-dark);
+}
+
+main {
+    min-height: 100vh;
+    padding: 6rem 0 2rem 0; /* Ajouter du padding-top pour compenser le header fixe */
+}
+
+.section {
+    padding: 2rem 0;
+    min-height: calc(100vh - 80px);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section h2 {
+    margin-bottom: 2rem;
+    color: var(--text);
+    font-size: 2rem;
+    text-align: center;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .section {
+        padding: 1rem 0;
+    }
+    
+    .section h2 {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+}
+
+/* Tablet Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        padding: 0 2rem;
+    }
+}
